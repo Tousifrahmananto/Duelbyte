@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Duelbyte • Rock Paper Scissors</title>
+    <link rel="icon" href="/byte.svg" />
+  </head>
+  <body>
+    <header class="d-flex align-items-center justify-content-between">
+      <div class="brand">
+        <img src="/byte.svg" alt="" />Duel<span>byte</span>
+      </div>
+      <nav class="d-flex gap-2">
+        <button id="rules">
+          <i data-lucide="circle-help"></i><span>How to play</span></button
+        ><button id="settings"><i data-lucide="settings"></i>Settings</button>
+      </nav>
+    </header>
+    <main>
+      <div id="round"></div>
+      <h1 id="headline" aria-live="polite">Choose your move</h1>
+      <div id="arena"></div>
+      <div id="action"></div>
+      <div id="seal"></div>
+    </main>
+    <button id="ask">
+      <img src="/byte.svg" alt="" />Ask Byte <span>AI</span>
+    </button>
+    <dialog>
+      <div class="d-flex align-items-center justify-content-between mb-3">
+        <h2></h2>
+        <button id="close" aria-label="Close"><i data-lucide="x"></i></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
